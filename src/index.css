@@ -1,0 +1,28 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0a0f;
+  --bg-card: #0f0f1a;
+  --border: #1a1a2e;
+  --neon-green: #39ff14;
+  --neon-pink: #ff2d78;
+  --neon-cyan: #00f5ff;
+  --neon-yellow: #f5e642;
+  --neon-blue: #4d79ff;
+  --neon-red: #ff3333;
+  --text: #c0c0d0;
+  --text-dim: #505060;
+  --font: "Courier New", Courier, monospace;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
