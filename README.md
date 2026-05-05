@@ -6,6 +6,9 @@ A visual reference for HTTP status codes, each paired with an anime image and a 
 
 Built with React + Vite. Dark terminal aesthetic, neon glow, scanlines.
 
+![Header](docs/screenshot-header.png)
+![Cards](docs/screenshot-cards.png)
+
 ## Features
 
 - 40 HTTP status codes (1xx → 5xx)
